@@ -1,93 +1,89 @@
 # MTB (Model Test Bench)
 
-**MTB** (**M**odel **T**est **B**ench) automates grid compliance simulation studies in both [DIgSILENT PowerFactory](https://www.digsilent.de/en/powerfactory.html) and [PSCAD](https://www.pscad.com/), with external plotting and comparison of RMS and EMT results.
+**MTB (Model Test Bench)** is an automation framework developed to support grid-compliance simulation studies using **PSS®E and PSCAD**. It automates the preparation and execution of selected simulation test cases and supports the analysis of simulation results.
 
-MTB is intended to help facility owners and model providers evaluate simulation model behaviour in the context of Danish grid-code requirements and Energinet simulation model requirements. It includes predefined case sets for RfG, DCC, unit testing, co-located generation/demand cases, and custom user-defined studies.
+The CTUIL MTB is intended to help generating-station owners, consultants and model developers evaluate generating-plant simulation models with reference to applicable **Indian grid requirements**, including the relevant Central Electricity Authority (CEA) technical standards and the CTUIL List of Studies.
 
-## MTB Workflow
+The framework provides a structured and repeatable process for preparing test cases, running simulations in PSS®E and PSCAD, reviewing plant responses and identifying model issues that may require correction.
 
-1. Configure the testcase workbook to test various requirements in e.g. EU 2016/631 with specific relevance to the Danish NC RfG
-2. Set up the MTB in PowerFactory and execute the selected simulation cases
-3. Set up the MTB in PSCAD and execute the selected simulation cases
-4. Plot and compare RMS and EMT results making use of among other things, analytically calculated guide curves, cursor metrics, and visual inspection
+---
 
-> [!IMPORTANT]
-> Using MTB in Danish grid connection processes is entirely voluntary, though recommended. The predefined test cases are designed to catch non-compliant behaviour in broad terms; they are not an exhaustive or fixed list. Existing cases can be edited, and new cases added, whenever relevant to properly assess compliance for a specific plant. Using MTB, including its predefined case sets, is not a guarantee of model compliance. The plant owner remains responsible for ensuring that models comply with the requirements applicable at any time, regardless of which test cases were run.
+## MTB Compliance Workflow
+
+The following workflow illustrates how MTB can be used for pre-submission verification and for addressing observations received during CTUIL's formal model review.
+
+!![MTB compliance workflow](docs/images/mtb-compliance-workflow.png)
+
+The process has two broad stages:
+
+1. **Consultant / developer pre-submission verification:** Prepare the PSS®E and PSCAD simulation models, execute the selected test cases through MTB, visualise the responses and review the results using the CON4 Analyser. If the results do not meet the applicable CEA criteria, the model can be tuned and the MTB checks repeated before submission.
+2. **CTUIL formal review:** Submit the model and supporting MTB results for CTUIL review. If observations are issued, the developer can revise the model and return to the MTB testing stage before resubmitting the updated results.
+
+The timelines shown in the workflow are indicative process durations, not guaranteed completion times.
+
+> **Important**
 >
-> Regardless of which test cases are run or passed, the connected plant must under no circumstances cause grid instability or reduce the security of the grid. Passing the predefined (or any) MTB test cases does not by itself constitute approval. A model will not be approved unless there is full confidence, established through whatever additional analysis and testing is necessary, that this requirement is met.
+> MTB is a supporting tool for systematic simulation testing and model evaluation. Execution of the predefined test cases, or satisfactory results in those cases, does not by itself establish complete compliance with applicable requirements or constitute CTUIL approval.
+>
+> The predefined test cases are based on the applicable CEA technical standards and CTUIL study requirements. They provide a structured basis for evaluation, but additional cases or analyses may be necessary depending on the generating plant, its control systems, the connection conditions and the specific study requirements.
+>
+> The responsibility for ensuring that the submitted models accurately represent the generating plant and satisfy the applicable requirements remains with the relevant project stakeholders. The assessment of grid security and model acceptability may require additional studies and technical review beyond the MTB test results.
 
-<p align="center">
-	<!-- <img src="https://github.com/user-attachments/assets/2264d07d-e99f-46ab-bbb1-4dceddcc614b" width="800" height="210" alt="MTB workflow from testcase workbook to simulation and plotting"> -->
-	<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2bb9ffc7-150d-482e-b54d-af127151b8b5" />
-</p>
+---
 
-## Python/Plotly Output Example
+## MTB Module Flow
 
-The MTB plotter generates interactive, self-contained HTML reports built with Plotly, letting users pan, zoom, and toggle signals directly in the browser without any additional software. One HTML output file is generated per testcase (or Rank), with multiple plots covering line voltages, line currents, active and reactive current components, active power, reactive power, frequency, and more.
+MTB is organised as a sequence of modules. The process is iterative: developers can return to an earlier module to correct inputs, debug the setup, rerun simulations or investigate response differences before proceeding.
 
-<p align="left">
-	<img width="1000" alt="Zoomed view of MTB HTML plot output features" src="https://github.com/user-attachments/assets/522c623e-e778-41ec-a800-d4f807ae7a46" />
-</p>
+!![MTB module flow](docs/images/mtb-module-flow.png)
 
-The generated HTML reports include:
+The main modules are:
 
-1. **Previous Rank** - navigates to the previous rank in the study, with wraparound.
-2. **Next Rank** - navigates to the next rank in the study, with wraparound.
-3. **More Ranks** - drop-down list for faster navigation between ranks.
-4. **Rank Number and Title** - shows the rank number and case title from `testcases.xlsx`.
-5. **Subsection Hyperlinks** - links to Figures, Cursors, and Source Data.
-6. **Figures subsection** - contains the result plot figures.
-7. **Plot Figure Hyperlinks** - links to each plot figure on the page.
-8. **Plot Figure Title** - taken from `figureSetup.csv`.
-9. **Plot Figure Units** - taken from `figureSetup.csv`.
-10. **Plot Figure Legend** - lists the plotted signals. Click a legend item to hide or show the corresponding trace.
-11. **Plotly Buttons** - standard Plotly controls for downloading, zooming, panning, autoscaling, and resetting axes.
+1. **Test Case Preparation** – Select and prepare the required test cases and verify the case setup and initial operating conditions.
+2. **Batch Running of Simulation Cases** – Execute the selected PSCAD and PSS®E cases through the MTB automation workflow.
+3. **Visualization Tool** – View and inspect PSCAD and PSS®E simulation results through a common HTML-based visualisation platform.
+4. **CON4 Analyser** – Analyse compliance and non-compliance behaviour, identify response differences and determine areas where model tuning may be required.
 
-## MTB Quickstart Wiki Guides
+The return arrows in the module-flow diagram represent the iterative debugging and refinement process. A developer can revisit the relevant preceding module, make corrections and repeat the required checks.
 
-| Section | Page                                                                                                                        | Purpose                                                                                         |
-| ------- | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| 1       | [Quickstart Testcases Workbook Guide](https://github.com/ctuilconn4/MTB/wiki/1.-Quickstart-Testcases-Workbook-Guide) | Configure`testcases.xlsx`, case sheets, settings, and event types.                            |
-| 2       | [Quickstart PowerFactory Guide](https://github.com/Energinet-SimTools/MTB/wiki/2.-Quickstart-PowerFactory-Guide)             | Set up and execute MTB cases in PowerFactory.                                                   |
-| 3       | [Quickstart PSCAD Guide](https://github.com/Energinet-SimTools/MTB/wiki/3.-Quickstart-PSCAD-Guide)                           | Set up and execute MTB cases in PSCAD.                                                          |
-| 4       | [Quickstart Plotter Guide](https://github.com/Energinet-SimTools/MTB/wiki/4.-Quickstart-Plotter-Guide)                       | Configure and run the MTB plotter.                                                              |
-| 5       | [Quickstart Guide Curve Generation](https://github.com/Energinet-SimTools/MTB/wiki/5.-Quickstart-Guide-Curve-Generation)     | Understand analytical guide curves generated by the plotter.                                    |
-| 6       | [Quickstart Cursor Metrics](https://github.com/Energinet-SimTools/MTB/wiki/6.-Quickstart-Cursor-Metrics)                     | Configure and interpret cursor metric tables.                                                   |
-| 7       | [Quickstart Python Utility Scripts](https://github.com/Energinet-SimTools/MTB/wiki/7.-Quickstart-Python-Utility-Scripts)     | Use helper scripts for model checks, data extraction,`.psout` inspection, and recovery.       |
-| A       | [Working with .psout files](https://github.com/Energinet-SimTools/MTB/wiki/A.-Working-with-.psout-files)                     | Use PSCAD`.psout` files with MHI tools, MTB helper functions, and conversion/listing scripts. |
+---
 
-The above Quickstart Wiki can also be downloaded as a single PDF file: [MTB 2.0 Quickstart Guide](<https://raw.githubusercontent.com/wiki/Energinet-SimTools/MTB/MTB%202.0%20Quickstart%20Guide.pdf>)
+## MTB Wiki and Documentation
 
-Example PowerFactory and PSCAD setups are available in [setup_examples](setup_examples). These examples demonstrate the MTB setup workflow only; they are not representative of compliant plant models.
+The MTB documentation is maintained in the project GitHub Wiki. The following pages provide the main entry points for users:
+
+| Section | Documentation | Purpose |
+|---|---|---|
+| 1 | [MTB Wiki – Home](https://github.com/ctuilconn4/MTB/wiki) | Main documentation index and project guidance. |
+| 2 | [PSS®E: Overview and Documentation](https://github.com/ctuilconn4/MTB/wiki/1.-PSSE:-Overview-and-Documentation) | PSS®E MTB workflow, testcase workbook, configuration and simulation guidance. |
+| 3 | [PSCAD: Overview and Documentation](https://github.com/ctuilconn4/MTB/wiki/2.-PSCAD:-Overview-and-Documentation) | PSCAD MTB workflow, testcase workbook, configuration and EMT simulation guidance. |
+
+Refer to the Wiki pages for the detailed setup instructions and the latest project-specific procedures.
+
+---
 
 ## Requirements
 
-Install the main MTB dependencies from the repository root:
+The MTB requires the relevant simulation software and Python environment to be installed and configured.
+
+Install the main MTB Python dependencies from the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-The plotter has a separate dependency file:
+If the plotter has a separate dependency file, install those dependencies from its directory:
 
 ```bash
 cd plotter
 python -m pip install -r requirements.txt
 ```
 
-### Tested Environments
+The principal software requirements are:
 
-- **PowerFactory**: PowerFactory 2025 SP4 with Python >= 3.11.
-- **PSCAD**: PSCAD 5.0.2.0 with embedded Python 3.7.2 or Python 3.13 as an external client. Compatibility is only guaranteed with Intel Fortran compilers.
+- **PSS®E** – for RMS simulation studies.
+- **PSCAD** – for EMT simulation studies.
+- **Python** – for MTB automation scripts and supporting utilities.
+- **Plotter dependencies** – for generating interactive simulation reports.
 
-## Releases
-
-See [CHANGELOG.md](CHANGELOG.md) for release notes.
-
-## Contributing
-
-Please use the [Issues tab](https://github.com/Energinet-SimTools/MTB/issues) to report bugs, request features, or suggest improvements.
-
-## Contact
-
-For inquiries, please contact the Energinet simulation model team: [simuleringsmodeller@energinet.dk](mailto:simuleringsmodeller@energinet.dk)
+Users must have the appropriate software installations, licences, model files and compiler dependencies required by their simulation environment.
