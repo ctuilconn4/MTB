@@ -12,7 +12,7 @@ The framework provides a structured and repeatable process for preparing test ca
 
 The following workflow illustrates how MTB can be used for pre-submission verification and for addressing observations received during CTUIL's formal model review.
 
-!![MTB compliance workflow](docs/images/mtb-compliance-workflow.png)
+![MTB compliance workflow](https://raw.githubusercontent.com/ctuilconn4/MTB/main/images/Readme_images/mtb-compliance-workflow.png)
 
 The process has two broad stages:
 
@@ -35,7 +35,7 @@ The timelines shown in the workflow are indicative process durations, not guaran
 
 MTB is organised as a sequence of modules. The process is iterative: developers can return to an earlier module to correct inputs, debug the setup, rerun simulations or investigate response differences before proceeding.
 
-!![MTB module flow](docs/images/mtb-module-flow.png)
+![MTB module flow](https://raw.githubusercontent.com/ctuilconn4/MTB/main/images/Readme_images/mtb-module-flow.png)
 
 The main modules are:
 
