@@ -55,7 +55,7 @@ The MTB documentation is maintained in the project GitHub Wiki. The following pa
 | Section | Documentation | Purpose |
 |---|---|---|
 | 1 | [MTB Wiki – Home](https://github.com/ctuilconn4/MTB/wiki) | Main documentation index and project guidance. |
-| 2 | [PSS®E: Overview and Documentation](https://github.com/ctuilconn4/MTB/wiki/1.-PSSE:-Overview-and-Documentation) | PSS®E MTB workflow, testcase workbook, configuration and simulation guidance. |
+| 2 | [PSSE: Overview and Documentation](https://github.com/ctuilconn4/MTB/wiki/1.-PSSE:-Overview-and-Documentation) | PSS®E MTB workflow, testcase workbook, configuration and simulation guidance. |
 | 3 | [PSCAD: Overview and Documentation](https://github.com/ctuilconn4/MTB/wiki/2.-PSCAD:-Overview-and-Documentation) | PSCAD MTB workflow, testcase workbook, configuration and EMT simulation guidance. |
 
 Refer to the Wiki pages for the detailed setup instructions and the latest project-specific procedures.
