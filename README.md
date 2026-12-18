@@ -66,6 +66,11 @@ Refer to the Wiki pages for the detailed setup instructions and the latest proje
 
 The MTB requires the relevant simulation software and Python environment to be installed and configured.
 
+### Python Version Requirement
+
+- **Required:** Python version below 3.14.
+- **Recommended:** Python 3.14
+
 Install the main MTB Python dependencies from the repository root:
 
 ```bash
@@ -83,7 +88,7 @@ The principal software requirements are:
 
 - **PSS®E** – for RMS simulation studies.
 - **PSCAD** – for EMT simulation studies.
-- **Python** – for MTB automation scripts and supporting utilities.
+- **Python** – Version below 3.14, preferably **Python 3.13.4**, for MTB automation scripts and supporting utilities.
 - **Plotter dependencies** – for generating interactive simulation reports.
 
 Users must have the appropriate software installations, licences, model files and compiler dependencies required by their simulation environment.
