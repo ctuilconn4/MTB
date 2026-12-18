@@ -180,7 +180,8 @@ def build(case, kind: str, criteria: dict, pair=None) -> Optional[dict]:
                 top=[names[0]], bottom=names[1:], bottom_names=bot_series, hlines=hl, vlines=vl, overlay=False)
 
 
-def _build_cmp(pair, criteria) -> Optional[dict]:
+# Retained 2026-12-03 for rollback: the previous event-relative comparison data.
+def _build_cmp_event_relative(pair, criteria) -> Optional[dict]:
     from .compare import _ref_time
     rms, emt = pair
     trr, tee = _ref_time(rms), _ref_time(emt)
@@ -208,6 +209,41 @@ def _build_cmp(pair, criteria) -> Optional[dict]:
                 data=np.column_stack([t] + cols), top_label=lab, bottom_label="P (pu)",
                 top=[f"{top}_RMS", f"{top}_EMT"], bottom=["P_RMS", "P_EMT"], bottom_names=["P RMS", "P EMT"],
                 hlines=[], vlines=[(0.0, "event")], overlay=True)
+
+
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: expose corrected absolute timestamps in interactive RMS–EMT comparison data.
+def _build_cmp(pair, criteria) -> Optional[dict]:
+    from .compare import _ref_time
+    rms, emt = pair
+    tr, te = _ref_time(rms), _ref_time(emt)
+    if tr is None or te is None:
+        return None
+    vrt = emt.det.category in ("LVRT", "HVRT")
+    top = "V" if vrt or emt.det.category in ("QCAP", "RAMP") else (
+        "fsrc" if emt.sig.has("fsrc") else "f")
+    start = max(float(rms.sig.t[0]), float(emt.sig.t[0]), min(tr, te) - 2.0)
+    end = min(float(rms.sig.t[-1]), float(emt.sig.t[-1]))
+    if end <= start:
+        return None
+    grid = np.arange(start, end, max(rms.sig.dt, 1e-3))
+
+    def res(case, key):
+        k = key if case.sig.has(key) else {"fsrc": "f", "f": "fsrc"}.get(key, key)
+        if not case.sig.has(k):
+            return np.full(grid.size, np.nan)
+        return np.interp(grid, case.sig.t, case.sig.get(k))
+
+    cols = [res(rms, top), res(emt, top), res(rms, "P"), res(emt, "P")]
+    t, cols = _thin(grid, cols)
+    events = [(tr, "RMS event"), (te, "EMT event")]
+    lab = "V at POI (pu)" if top == "V" else "f (Hz)"
+    return dict(title=TITLE["cmp"], x_label="simulation time (s), corrected by project offsets",
+                columns=["time_s", f"{top}_RMS", f"{top}_EMT", "P_RMS", "P_EMT"],
+                data=np.column_stack([t] + cols), top_label=lab, bottom_label="P (pu)",
+                top=[f"{top}_RMS", f"{top}_EMT"], bottom=["P_RMS", "P_EMT"],
+                bottom_names=["P RMS", "P EMT"], hlines=[], vlines=events, overlay=True)
+# END CODEX EXTENSION — 2026-12-03
 
 
 def write_csv(d: dict, path: str) -> str:

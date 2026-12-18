@@ -1,8 +1,0 @@
-tag,name,status,reason,passes,p_target,p_poi,q_target,q_poi,v_target,v_poi,e_thevenin,attempts,sav_file
-C1,C1_V1.00_100pct_PF1.00lag,OK,,1,189.0,189.1776,0.0,-0.1563,1.0,0.9997,1.0,1,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C1_V1.00_100pct_PF1.00lag.sav
-C2,C2_V1.00_50pct_PF1.00lag,OK,,2,94.5,94.6868,0.0,0.0465,1.0,1.0001,0.9951,2,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C2_V1.00_50pct_PF1.00lag.sav
-C3,C3_V1.00_25pct_PF1.00lag,OK,,2,47.25,47.4296,0.0,-0.0594,1.0,1.0,0.9963,2,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C3_V1.00_25pct_PF1.00lag.sav
-C4,C4_V1.00_10pct_PF1.00lag,OK,,1,18.9,19.0855,0.0,0.0082,1.0,1.0018,1.0,1,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C4_V1.00_10pct_PF1.00lag.sav
-C5,C5_V1.00_90pct_PF1.00lag,OK,,1,170.1,170.2819,0.0,-0.1052,1.0,1.0016,1.0,1,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C5_V1.00_90pct_PF1.00lag.sav
-C6,C6_V0.95_100pct_PF0.95lag,OK,,2,189.0,189.1788,62.1801,61.9216,0.95,0.9498,0.8838,2,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C6_V0.95_100pct_PF0.95lag.sav
-C7,C7_V1.05_100pct_PF0.95lead,OK,,3,189.0,189.1744,-62.1786,-62.2912,1.05,1.0511,1.112,3,C:\Users\YASH\Downloads\mtb_psse_dea_v3.0_koppal\mtb_psse_dea_v3.0\seven_cases\C7_V1.05_100pct_PF0.95lead.sav

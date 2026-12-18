@@ -267,6 +267,8 @@
       "mae_recovery": 0.1,
       "mae_settling": 0.03,
       "mae_response": 0.03,
+      "mae_settled": 0.03,
+      "mae_ramp": 0.03,
       "transient_exclusion_s": 0.04,
       "clause": "CTUIL list H.5 (RMS vs EMT comparison); IEC 61400-27-2 method",
       "text": "RMS and EMT responses agree"
@@ -277,6 +279,35 @@
       "max_diff_s": 0.2,
       "clause": "CTUIL list H.5",
       "text": "RMS and EMT recovery timing agree"
+    },
+    "cmp_response": {
+      "label": "Observation",
+      "weight": 4,
+      "provisional": true,
+      "signals": ["P", "Q", "V", "Iq", "Id", "I2", "V2", "I_total", "f"],
+      "signal_mae_pu": {},
+      "signal_mae": {
+        "f": {
+          "unit": "Hz",
+          "windows": {
+            "pre": 0.05,
+            "during": 0.1,
+            "recovery": 0.1,
+            "settling": 0.05,
+            "response": 0.05,
+            "settled": 0.05,
+            "ramp": 0.05
+          }
+        }
+      },
+      "metric_max_abs_diff": {
+        "droop_pct": {"max_diff": 1.0, "unit": "percentage points"},
+        "fr_delay_s": {"max_diff": 0.2, "unit": "s"},
+        "fr_rise_s": {"max_diff": 0.2, "unit": "s"},
+        "fr_settling_s": {"max_diff": 0.2, "unit": "s"}
+      },
+      "clause": "Project-defined RMS-EMT model comparison tolerances; not a grid-code compliance limit",
+      "text": "Paired RMS and EMT responses remain within the configured signal and metric differences"
     }
   }
 }

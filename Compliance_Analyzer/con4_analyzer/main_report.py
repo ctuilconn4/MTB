@@ -188,6 +188,26 @@ def section_dashboard(run: dict, res=None) -> str:
 
 
 # ------------------------------------------------------------------ 3. RMS vs EMT
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: expose every configured model-to-model response deviation in HTML.
+# Remove this function and its call below to restore the previous benchmark view.
+def _render_configured_cmp_findings(findings) -> str:
+    fs = [f for f in findings if f.rule == "cmp_response"]
+    if not fs:
+        return ""
+    fs.sort(key=lambda f: (f.test_id, f.window, f.metric))
+    e = html.escape
+    out = ["<div class='study'>Response deviations beyond configured thresholds</div>"
+           "<div class='card' style='padding:0;overflow:hidden'><div class='tblwrap'><table class='kt'>"
+           "<tr><th>Test pair</th><th>Response / metric</th><th>Window</th><th>Finding</th></tr>"]
+    for f in fs:
+        out.append(f"<tr><td><b>{e(f.test_id)}</b></td><td>{e(f.metric)}</td><td>{e(f.window)}</td>"
+                   f"<td class='obs' title='{e(f.limit, quote=True)}'>{e(f.message)}</td></tr>")
+    out.append("</table></div></div>")
+    return "".join(out)
+# END CODEX EXTENSION — 2026-12-03
+
+
 def section_benchmark(res, pair_plots: Dict[tuple, str]) -> str:
     R = res.criteria["rules"]
     cw, ct = R["cmp_window"], R["cmp_timing"]
@@ -254,6 +274,8 @@ def section_benchmark(res, pair_plots: Dict[tuple, str]) -> str:
                           f"<p class='note'>Blue = RMS (PSS/E) {e(rn)}; orange = EMT (PSCAD) {e(en)}. "
                           "Shaded = EMT analysis windows.</p></div></details>")
     o.append("</table></div></div>")
+    # Added 2026-12-03: display generic configured response-deviation findings.
+    o.append(_render_configured_cmp_findings(res.findings))
     received = {c.test.id for c in res.cases if c.test}
     missing = [t for t in cat.CATALOGUE if t.platform == "RMS" and t.pair and
                ((t.id in received) != (t.pair in received))]

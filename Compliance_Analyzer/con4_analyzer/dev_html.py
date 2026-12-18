@@ -40,6 +40,14 @@ def _safe(s: str) -> str:
     return re.sub(r"[^A-Za-z0-9_.-]+", "_", s)
 
 
+# BEGIN CODEX COMPATIBILITY EXTENSION — 2026-12-03
+# Purpose: keep script-safe JSON escaping compatible with Python 3.8–3.11 f-strings.
+# Remove this helper and restore the original inline expression to undo this workaround.
+def _script_json(data) -> str:
+    return json.dumps(data).replace("</", "<" + chr(92) + "/")
+# END CODEX COMPATIBILITY EXTENSION — 2026-12-03
+
+
 CSS = """
 :root{--ink:#1d2433;--mute:#5b6577;--line:#d7dce5;--head:#1f3864;--grp:#2f5597;--sub:#e6ecf6;
 --red-bg:#ffc7ce;--red-fg:#9c0006;--org-bg:#fcd5b4;--org-fg:#7a3a05;--bg:#ffffff;--card:#f7f9fc;--link:#1f4fbf}
@@ -285,7 +293,7 @@ def write_dev_html(res, path: str, label: str = "", data_mode: str = "embed") ->
 {graphs}
 <div class="disc">{html.escape(DISCLAIMER.replace("in this sheet", "on this page"))}</div>
 </div><div id="tt"></div>
-<script type="application/json" id="specs">{json.dumps(specs).replace("</", "<\\/")}</script>
+<script type="application/json" id="specs">{_script_json(specs)}</script>
 {"".join(embeds)}
 <script>{_vendor("uPlot.iife.min.js")}</script>
 <script>{JS}</script>

@@ -64,8 +64,61 @@ EXTRA = {
 }
 
 
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: allow generic RMS–EMT signal and metric flags to appear in Indicators.
+# Remove this block and its helper call below to restore the earlier CMP columns.
+def _comparison_extra_columns():
+    return {
+        "CMP_MAE_V": ("RMS–EMT V error (MAE)", "pu, worst window", 3),
+        "CMP_MAE_Iq": ("RMS–EMT Iq error (MAE)", "pu, worst window", 3),
+        "CMP_MAE_Id": ("RMS–EMT Id error (MAE)", "pu, worst window", 3),
+        "CMP_MAE_I2": ("RMS–EMT I2 error (MAE)", "pu, worst window", 3),
+        "CMP_MAE_V2": ("RMS–EMT V2 error (MAE)", "pu, worst window", 3),
+        "CMP_MAE_I_total": ("RMS–EMT total current error (MAE)", "pu, worst window", 3),
+        "CMP_MAE_f": ("RMS–EMT frequency error (MAE)", "Hz, worst window", 3),
+        "CMP_droop_pct": ("RMS–EMT droop difference", "percentage points", 2),
+        "CMP_fr_delay_s": ("RMS–EMT FR delay difference", "s", 3),
+        "CMP_fr_rise_s": ("RMS–EMT FR rise-time difference", "s", 3),
+        "CMP_fr_settling_s": ("RMS–EMT FR settling difference", "s", 3),
+    }
+
+
+def _comparison_indicator_value(key, rows):
+    if key.startswith("CMP_MAE_"):
+        signal = key[len("CMP_MAE_"):]
+        values = [r.mae for r in rows if r.signal == signal and r.window != "metric"]
+        return max(values) if values else None
+    metric = key[4:] if key.startswith("CMP_") else key
+    row = next((r for r in rows if r.window == "metric" and r.signal == metric), None)
+    if row is None:
+        return None
+    return row.me * 1000 if metric.endswith("_ms") else row.me
+
+
+EXTRA.update(_comparison_extra_columns())
+# END CODEX EXTENSION — 2026-12-03
+
+
 def _num(v):
     return v if isinstance(v, float) and math.isfinite(v) else None
+
+
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: suppress blank / non-finite metric rows in the Indicators outputs.
+# Remove this helper and its two call-site checks below to restore prior display behavior.
+def _indicator_display_value(value):
+    if value is None:
+        return None
+    try:
+        numeric = float(value)
+    except (TypeError, ValueError):
+        return value
+    if math.isnan(numeric):
+        return None
+    if math.isinf(numeric):
+        return "never" if numeric > 0 else None
+    return value
+# END CODEX EXTENSION — 2026-12-03
 
 
 def build_rows(res):
@@ -115,9 +168,10 @@ def build_rows(res):
             lab = min((f.label for f in mf), key=lambda l: ORDER[l]) if mf else None
             if lab is None:
                 continue                      # only values to be improved are shown
-            v = _num(m.value)
-            if v is None and m.value == float("inf"):
-                v = "never"
+            # Added 2026-12-03: do not emit an indicator with no finite value.
+            v = _indicator_display_value(m.value)
+            if v is None:
+                continue
             cells[k] = (v, lab, " | ".join(f.message for f in mf))
         # findings on metrics outside the key set -> extra columns
         for f in fs:
@@ -132,17 +186,15 @@ def build_rows(res):
                     continue
             if key.startswith("CMP_"):
                 rr = cmp_by_rms.get(c.name, [])
-                if key in ("CMP_MAE_P", "CMP_MAE_Q"):
-                    sig = key[-1]
-                    w = [r for r in rr if r.signal == sig and r.window != "metric"]
-                    v = max((r.mae for r in w), default=None)
-                else:
-                    sig = key[4:]
-                    r = next((r for r in rr if r.window == "metric" and r.signal == sig), None)
-                    v = None if r is None else (r.me * 1000 if sig.endswith("_ms") else r.me)
+                # Added 2026-12-03: resolve configured CMP metrics/signals through the helper above.
+                v = _comparison_indicator_value(key, rr)
             else:
                 m = c.metrics.get(key)
                 v = _num(m.value) if m else _num(f.value)
+            # Added 2026-12-03: skip uncalculable extra / RMS–EMT metrics too.
+            v = _indicator_display_value(v)
+            if v is None:
+                continue
             same = [g for g in fs if (f"CMP_{g.metric}" if g.rule.startswith("cmp") else g.metric) == key]
             lab = min((g.label for g in same), key=lambda l: ORDER[l])
             cells[key] = (v, lab, " | ".join(g.message for g in same))

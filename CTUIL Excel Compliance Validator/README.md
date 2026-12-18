@@ -1,62 +1,49 @@
-# CTUIL Compliance Validator EXE FILE README
+# CTUIL Compliance Validator
 
-## Overview
+Validates filename, document name, and folder name references in a CTUIL compliance
+validation workbook against submitted folders and zip files.
 
-CTUIL Compliance Validator is a desktop application that validates document references in a CTUIL Compliance Validation Excel workbook against the submitted folders and ZIP files. It generates a new workbook with **Yes/No** validation results for each document reference.
+## Install
 
----
+```powershell 
+cd "C:\Users\yourUsername\Desktop\CTUIL\1 My Work\Complaince Sheet Verifier\ComplianceValidator"
+py -m pip install -r requirements.txt
+```
 
-## How to Use
+## Run to open GUI
+```powershell
+py gui.py
+```
+## Run main.py with below command prompt to validate from Terminal without GUI
+```powershell
+py main.py "..\CON4_Compliance_Validation_Sheet.xlsx" "..\Folderpath" -o "..\CON4_Compliance_Validation_Sheet_validated.xlsx"
+```
+You can pass multiple search roots:
 
-1. Launch **CTUIL Compliance Validator.exe**.
-2. Select the **Compliance Workbook (.xlsx)**.
-3. Add one or more **Submission Folders** and/or **ZIP Files**.
-4. Choose the **Output Workbook** location (or use the default suggested path).
-5. Click **Start Validation**. Open in full Dialogue box if button not visible.
+```powershell
+py gui.py
+```
+#For running main.py without GUI
+```powershell
+py main.py "..\CON4_Compliance_Validation_Sheet.xlsx" "D:\SubmissionFolder" "D:\Submission.zip"
+```
+## What It Does
 
-The application will scan all selected files, validate the document references, and generate a validated Excel workbook.
+- Scans folders, zip files, and nested zip files.
+- Detects filename-like headers across all workbook sheets, even when columns are
+  hidden or located at different positions.
+- Handles examples such as `File Name(pdf)`, `File Name(PSSE/PSCAD)`,
+  `Document Name`, `Name of File/ Folder Name`, and `Ref Document Name`.
+- Matches case-insensitively and supports:
+  - `filename.extension`
+  - `folder\filename.extension`
+  - `folder\filename`
+  - `filename`
+- Adds one `Found? - <header>` status column beside each detected filename column.
+- Writes `Yes` only when all references in that cell are found; otherwise writes
+  `No`.
+- Adds comments showing matched and missing paths unless `--no-comments` is used.
+- Adds Remarks column showing matched and missing paths.
 
----
 
-## Output
-
-The generated workbook includes:
-
-* A validation column beside each detected filename/document column.
-* **Yes** if all referenced files are found.
-* **No** if one or more referenced files are missing.
-* Optional comments showing matched and missing file paths (unless **No Comments** is selected).
-
----
-## Key Features
-* Validates document references in the CONN-4 Compliance Validation workbook.
-* Supports both submission folders and ZIP files (including nested ZIP files).
-* Automatically detects document/filename columns across all worksheets.
-* Supports:
-  1. Single document references
-  2. Multiple document references separated by commas or line breaks
-* Generates a new validated workbook without modifying the original file.
-* Adds:
-  1. CTUIL Validation Status (Yes/No)
-  2. CTUIL Validation Remarks, indicating missing document references where applicable.
-* Ignores non-document placeholders such as NA, N/A, /////, etc.
-* Simple GUI (graphical user interface) with no command-line operation required.
-* The GitHub repository containing the complete source code as well as the EXE file is also available for reference and future enhancements at https://github.com/Ridhimagupta0603/CTUIL-Compliance-Validator
-## Notes
-
-* Supports multiple folders and ZIP files.
-* Supports nested ZIP files.
-* Original workbook is not modified.
-* A new validated workbook is created at the selected output location.
-
----
-
-## Requirements
-
-* Windows 10 or later
-* Microsoft Excel workbook (.xlsx)
-* No Python installation is required to run the executable.
-
----
-
-**Version:** 1.0 Ridhima Gupta ©
+Use `--dry-run` to check detected columns without writing an output workbook.

@@ -217,7 +217,8 @@ def plot_case(case, out_dir: str, criteria: Optional[dict] = None) -> Optional[s
 RMS_C, EMT_C = "#2a78d6", "#eb6834"      # categorical slots 1-2 (validated pair)
 
 
-def plot_pair(rms, emt, out_dir: str) -> Optional[str]:
+# Retained 2026-12-03 for rollback: the previous event-relative overlay.
+def _plot_pair_event_relative(rms, emt, out_dir: str) -> Optional[str]:
     """Overlay of a paired RMS (PSS/E) and EMT (PSCAD) test, aligned at the event instant."""
     try:
         import matplotlib
@@ -270,3 +271,89 @@ def plot_pair(rms, emt, out_dir: str) -> Optional[str]:
     fig.savefig(path, dpi=85, bbox_inches="tight")
     plt.close(fig)
     return path
+
+
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: benchmark on corrected absolute simulation time and include total POI current.
+# To undo, restore plot_pair to delegate to _plot_pair_event_relative below.
+def plot_pair(rms, emt, out_dir: str) -> Optional[str]:
+    return _plot_pair_absolute_time(rms, emt, out_dir)
+
+
+def _plot_pair_absolute_time(rms, emt, out_dir: str) -> Optional[str]:
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except ImportError:
+        return None
+    from .compare import _ref_time
+    from .metrics import current_mag
+
+    tr, te = _ref_time(rms), _ref_time(emt)
+    if tr is None or te is None:
+        return None
+    category = emt.det.category
+    if category in ("LVRT", "HVRT"):
+        keys = [("V", "V at POI (pu)"), ("Iq", "Reactive current Iq (pu)"),
+                ("P", "Active power P (pu)")]
+        if current_mag(rms.sig) is not None and current_mag(emt.sig) is not None:
+            keys.append(("I_total", "Total current at POI (pu)"))
+        pre_s = 0.5
+        event_ends = [c.det.times.get("tc") or c.sig.t[-1] for c in (rms, emt)]
+        end = min(rms.sig.t[-1], emt.sig.t[-1], max(event_ends) + 2.5)
+    elif category in ("FR", "IFR", "FRANGE", "RATED"):
+        keys = [("f", "Frequency (Hz)"), ("P", "Active power P (pu)"),
+                ("Q", "Reactive power Q (pu)")]
+        pre_s = 2.0
+        end = min(rms.sig.t[-1], emt.sig.t[-1])
+    elif category == "RAMP":
+        keys = [("P", "Active power P (pu)"), ("Q", "Reactive power Q (pu)"),
+                ("V", "V at POI (pu)")]
+        pre_s = 5.0
+        end = min(rms.sig.t[-1], emt.sig.t[-1])
+    else:
+        keys = [("V", "V at POI (pu)"), ("Q", "Reactive power Q (pu)"),
+                ("P", "Active power P (pu)")]
+        pre_s = 2.0
+        end = min(rms.sig.t[-1], emt.sig.t[-1])
+
+    start = max(min(rms.sig.t[0], emt.sig.t[0]), min(tr, te) - pre_s)
+    if end <= start:
+        end = min(rms.sig.t[-1], emt.sig.t[-1])
+    if end <= start:
+        return None
+
+    fig, axes = plt.subplots(len(keys), 1, figsize=(10, max(6.6, 2.15 * len(keys))), sharex=True)
+    axes = np.atleast_1d(axes)
+    fig.subplots_adjust(hspace=0.38)
+    for i, (ax, (key, name)) in enumerate(zip(axes, keys)):
+        for case, col, lab in ((rms, RMS_C, "RMS (PSS/E)"), (emt, EMT_C, "EMT (PSCAD)")):
+            if key == "I_total":
+                values = current_mag(case.sig)
+            else:
+                kk = key if case.sig.has(key) else {"f": "fsrc", "V": "Vsrc"}.get(key, key)
+                values = case.sig.get(kk) if case.sig.has(kk) else None
+            if values is None:
+                continue
+            mask = (case.sig.t >= start) & (case.sig.t <= end)
+            tt, xx = _dec(case.sig.t[mask], values[mask])
+            ax.plot(tt, xx, lw=1.6 if lab.startswith("RMS") else 1.2, color=col, label=lab)
+        for w, (wa, wb) in emt.det.windows.items():
+            ax.axvspan(wa, wb, color=WIN_COLORS.get(w, "#bbbbbb"), alpha=0.08, lw=0)
+        ax.axvline(tr, color=RMS_C, lw=0.8, ls="--", label="RMS event" if i == 0 else None)
+        ax.axvline(te, color=EMT_C, lw=0.8, ls="--", label="EMT event" if i == 0 else None)
+        ax.set_title(name, fontsize=8.5, loc="left")
+        ax.tick_params(labelsize=7)
+        ax.grid(alpha=0.3)
+    axes[0].legend(fontsize=7, loc="best")
+    axes[-1].set_xlabel("simulation time (s), corrected by project offsets", fontsize=7)
+    axes[-1].set_xlim(start, end)
+    fig.suptitle(f"{rms.test.id} (RMS) vs {emt.test.id} (EMT) | {emt.test.describe()}", fontsize=9)
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "pair_" + _plot_stem(rms.path, emt.path,
+                                                        rms.test.id, emt.test.id) + ".png")
+    fig.savefig(path, dpi=85, bbox_inches="tight")
+    plt.close(fig)
+    return path
+# END CODEX EXTENSION — 2026-12-03

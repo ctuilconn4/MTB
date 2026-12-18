@@ -91,6 +91,10 @@ MATRIX_GROUPS = [
     ("Q capability", {"qcap"}),
     ("RMS vs EMT", {"cmp_window", "cmp_timing"}),
 ]
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: place generic configured model-deviation findings in the RMS–EMT group.
+MATRIX_GROUPS.append(("RMS vs EMT response deviations", {"cmp_response"}))
+# END CODEX EXTENSION — 2026-12-03
 ABBR = {"Non-compliance": "NC", "Observation": "OBS", "Data issue": "DATA"}
 
 

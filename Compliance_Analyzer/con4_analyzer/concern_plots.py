@@ -65,6 +65,42 @@ def _dec(t, x, n=3000):
     return t[::k], x[::k]
 
 
+# BEGIN CODEX EXTENSION — 2026-12-03
+# Purpose: render RMS–EMT indicator overlays on corrected absolute time.
+def _plot_cmp_absolute(a1, a2, pair):
+    rms, emt = pair
+    from .compare import _ref_time
+    tr, te = _ref_time(rms), _ref_time(emt)
+    if tr is None or te is None:
+        return
+    start = max(float(rms.sig.t[0]), float(emt.sig.t[0]), min(tr, te) - 0.5)
+    end = min(float(rms.sig.t[-1]), float(emt.sig.t[-1]))
+    if end <= start:
+        return
+    top = "V" if emt.det.category in ("LVRT", "HVRT", "QCAP", "RAMP") else (
+        "fsrc" if emt.sig.has("fsrc") else "f")
+    for case, col, lab in ((rms, C_RMS, "RMS (PSS/E)"), (emt, C_EMT, "EMT (PSCAD)")):
+        for ax, key in ((a1, top), (a2, "P")):
+            kk = key if case.sig.has(key) else {"fsrc": "f", "f": "fsrc"}.get(key, key)
+            if not case.sig.has(kk):
+                continue
+            tt, xx = _seg(case.sig, kk, start, end)
+            tt, xx = _dec(tt, xx)
+            ax.plot(tt, xx, color=col, lw=1.4 if ax is a2 else 1.0, label=lab)
+    for wa, wb in [v for w, v in emt.det.windows.items()]:
+        a1.axvspan(wa, wb, color="#bbbbbb", alpha=0.08, lw=0)
+        a2.axvspan(wa, wb, color="#bbbbbb", alpha=0.08, lw=0)
+    a1.axvline(tr, color=C_RMS, lw=0.8, ls="--", label="RMS event")
+    a1.axvline(te, color=C_EMT, lw=0.8, ls="--", label="EMT event")
+    a2.axvline(tr, color=C_RMS, lw=0.8, ls="--")
+    a2.axvline(te, color=C_EMT, lw=0.8, ls="--")
+    a1.set_ylabel("V (pu)" if top == "V" else "f (Hz)", fontsize=7)
+    a2.set_ylabel("P (pu)", fontsize=7)
+    a2.set_xlim(start, end)
+    a2.legend(fontsize=6.5, loc="best")
+# END CODEX EXTENSION — 2026-12-03
+
+
 def make(case, kind: str, criteria: dict, out_dir: str, pair=None) -> Optional[str]:
     try:
         import matplotlib
@@ -225,23 +261,9 @@ def make(case, kind: str, criteria: dict, out_dir: str, pair=None) -> Optional[s
             a2.axhline(-req.value, **LIM)
         a2.set_ylabel("Q (pu)", fontsize=7)
     elif kind == "cmp" and pair is not None:
-        rms, emt = pair
-        from .compare import _ref_time
-        trr, tee = _ref_time(rms), _ref_time(emt)
-        span_b = min(rms.sig.t[-1] - trr, emt.sig.t[-1] - tee, 4.0 if emt.det.category in ("LVRT", "HVRT") else 1e9)
-        top = "V" if emt.det.category in ("LVRT", "HVRT", "QCAP", "RAMP") else ("fsrc" if emt.sig.has("fsrc") else "f")
-        for cs, tref, col, lab in ((rms, trr, C_RMS, "RMS (PSS/E)"), (emt, tee, C_EMT, "EMT (PSCAD)")):
-            for ax, key in ((a1, top), (a2, "P")):
-                kk = key if cs.sig.has(key) else {"fsrc": "f", "f": "fsrc"}.get(key, key)
-                if not cs.sig.has(kk):
-                    continue
-                tt, xx = _seg(cs.sig, kk, tref - 0.5, tref + span_b)
-                tt, xx = _dec(tt - tref, xx)
-                ax.plot(tt, xx, color=col, lw=1.4 if ax is a2 else 1.0, label=lab)
-        a1.set_ylabel("V (pu)" if top == "V" else "f (Hz)", fontsize=7)
-        a2.set_ylabel("P (pu)", fontsize=7)
-        a2.legend(fontsize=6.5, loc="best")
-        t0 = 0.0
+        # Added 2026-12-03: use the isolated absolute-time comparison plot helper above.
+        _plot_cmp_absolute(a1, a2, pair)
+        t0 = None
     else:
         plt.close(fig)
         return None
@@ -252,7 +274,7 @@ def make(case, kind: str, criteria: dict, out_dir: str, pair=None) -> Optional[s
     for ax in (a1, a2):
         ax.grid(alpha=0.3)
         ax.tick_params(labelsize=6.5)
-    a2.set_xlabel("time (s)" if kind != "cmp" else "time from event (s)", fontsize=7)
+    a2.set_xlabel("time (s)" if kind != "cmp" else "simulation time (s), corrected by project offsets", fontsize=7)
     fig.suptitle(f"{case.test.id}  –  {TITLE.get(kind, kind)}   (red = limit)", fontsize=8.5)
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, f"ind_{case.test.id}_{kind}.png")
