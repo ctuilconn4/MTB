@@ -1,0 +1,15 @@
+{
+  "project_name": "xyz",
+  "connectivity_quantum_mw": 117.5,
+  "vbase_kv": 220,
+  "f_nom_hz": 50.0,
+  "scr_actual": null,
+  "plant_type": "Solar",
+  "psse_sbase_mva": 100.0,
+  "q_sign_rms": 1.0,
+  "q_sign_emt": 1.0,
+  "abc_units": "auto",
+  "channel_map": "CON4_Review/channel_map.json",
+  "time_offset_rms_s": -0.1,
+  "time_offset_emt_s": -1.0
+}

@@ -1,0 +1,8 @@
+{
+  "project_name": "SYNTHETIC DEMO - 500 MW Solar (not a real plant)",
+  "connectivity_quantum_mw": 500.0,
+  "vbase_kv": 400.0,
+  "f_nom_hz": 50.0,
+  "scr_actual": 4.2,
+  "plant_type": "Solar"
+}

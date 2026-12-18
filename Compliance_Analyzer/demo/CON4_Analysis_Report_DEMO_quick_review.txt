@@ -1,0 +1,52 @@
+CON-4 QUICK REVIEW | SYNTHETIC DEMO - 500 MW Solar (not a real plant)
+28 files | 10 non-compliance | 6 observation | 6 data issue
+Flags only - not a compliance certificate. Final decision: CTUIL.  (* = provisional limit)
+
+NON-COMPLIANCE (10)
+  EMT-63  HVRT 1.3 pu / 0.2 s, 1PH, P0=1.0 pu     Plant tripped / ceased output at t = 1.630 s
+                                                  -> check inverter/plant protection (UV/OV, frequency, ROCOF, DC-link) against the CEA ride-t~
+  EMT-33  LVRT 0.5 pu / 1.65 s, 3PH, P0=0.5 pu    Reactive current injection +0.320 pu is 40% of the required +0.800 pu (K=2) *
+                                                  -> FRT K-gain, current limit / priority (Iq first), voltage measurement point and filtering ~
+  EMT-25  LVRT 0.15 pu / 0.3 s, 3PH, P0=1.0 pu    P recovery to 90% after voltage recovery: 1.39 s exceeds 1 s *
+                                                  -> post-fault P ramp limit, current-limit/priority release, PPC freeze/unfreeze logic
+  EMT-27  LVRT 0.5 pu / 1.65 s, LL, P0=1.0 pu     Iq response time: 45 ms exceeds 30 ms *
+                                                  -> FRT detection delay, Iq gain, current-controller or PLL bandwidth, PPC-to-inverter FRT ha~
+  RMS-23  Set-point ramp down (<10%/min)          Ramp rate: 15 %/min exceeds 10 %/min
+                                                  -> Ramp-rate limiter missing or set above 10%/min in the PPC
+  EMT-59  Frequency step >0.3 Hz down, P0=0.9 pu  Active power change 1 s after the step: 8.92 % Pmax is below 10 % Pmax
+                                                  -> PPC frequency loop delay / ramp limits; consider inverter-level fast response
+  RMS-24  Frequency 50 -> 50.15 Hz, P0=1.0 pu, ~  Droop 7.00% is above 6.0% (under-responsive)
+                                                  -> Droop setting outside 3-6% or dead band handled differently
+  EMT-13  Q capability at V=0.95 pu, SVG in       Inductive capability -0.291 pu short of required -0.329 pu (0.95 pf) *
+                                                  -> inverter PQ capability at site temperature, transformer/cable losses, SVG sizing
+  EMT-19  Frequency 50 -> 49.5 Hz at V=0.95 pu,~  Output at off-nominal V/f: 0.955 pu is below 0.98 pu *
+                                                  -> inverter current/apparent-power limit at 0.95 pu, derating, Q priority
+  RMS-13  LVRT 0.85 pu / 3.0 s, 3PH, P0=1.0 pu    Steady P at POI 1.054 pu exceeds the connectivity quantum
+                                                  -> Plant exports more than the connectivity quantum at POI (CTUIL list K.1)
+
+OBSERVATION (6)
+  RMS-15  LVRT 0.15 pu / 0.3 s, 3PH, P0=1.0 pu    P differs between RMS (RMS-15) and EMT (EMT-25) in the recovery window: MAE 0.274 pu, max 0.704 pu
+                                                  -> re-tune the generic RMS model against the EMT/OEM model
+  RMS-13  LVRT 0.85 pu / 3.0 s, 3PH, P0=1.0 pu    P settles +0.060 pu away from its pre-event value
+                                                  -> check PPC freeze/reset after FRT
+  EMT-41  LVRT 0.85 pu / 3.0 s, 3PH, P0=0.25 pu   Poorly damped post-event oscillation: ζ = 0.033 at 2.49 Hz
+                                                  -> weak-grid interaction at the SCR used; PLL / voltage-control / PPC gains
+  RMS-15  LVRT 0.15 pu / 0.3 s, 3PH, P0=1.0 pu    P_recovery_s: RMS 0.485 vs EMT 1.39 (s)
+                                                  -> re-tune RMS model FRT/recovery parameters
+  RMS-9   Frequency 50 -> 49.5 Hz at V=0.95 pu,~  P differs between RMS (RMS-9) and EMT (EMT-19) in the response window: MAE 0.042 pu, max 0.046 pu
+                                                  -> re-tune the generic RMS model against the EMT/OEM model
+  RMS-31  Frequency step >0.3 Hz down, P0=0.9 pu  Reached 9.98% of Pmax = 100% of the available headroom (10.0%); the test dispatch leaves no margin above 10%
+                                                  -> PPC frequency loop delay / ramp limits; consider inverter-level fast response
+
+DATA / SET-UP ISSUES (6)
+  EMT-40  LVRT 0.15 pu / 0.3 s, LG, P0=0.5 pu     Missing channel(s): V2, I2 (negative-sequence quantities required for unbalanced cases, CTUIL list K.16)
+  RMS-17  LVRT 0.5 pu / 1.65 s, 3PH, P0=0.5 pu    Test identified as RMS-17 with low confidence. File name names RMS-16 but the detected conditions match RMS-17
+  EMT-40  LVRT 0.15 pu / 0.3 s, LG, P0=0.5 pu     Unbalanced case without negative-sequence or phase channels: retained faulted-phase voltage cannot be measured
+  RMS-13  LVRT 0.85 pu / 3.0 s, 3PH, P0=1.0 pu    No steady initial window found (P/Q/V never steady for 0.5 s); initialisation may be poor
+  RMS-13  LVRT 0.85 pu / 3.0 s, 3PH, P0=1.0 pu    P not steady before the event (range 0.0112 pu)
+  EMT-24  LVRT 0.5 pu / 1.65 s, 3PH, P0=1.0 pu    Pre-event P 0.940 pu vs specified 1.0 pu
+
+NO ISSUE FLAGGED
+  EMT-17, EMT-50, EMT-52, EMT-55, EMT-58, EMT-60, EMT-62, RMS-3, RMS-7, RMS-14, RMS-32
+
+NOT SUBMITTED: 77 of 105 time-domain tests (EMT 48, RMS 29) - full list in the Coverage section of the HTML/Excel report

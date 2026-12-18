@@ -1,0 +1,130 @@
+{
+  "_comment": "Regex aliases (case-insensitive) used to map result-file columns to canonical signals. Keys are tried in the order listed; a column is assigned to only one signal. Override any mapping per project with project.json -> 'channels'.",
+  "order": [
+    "t",
+    "Vsrc",
+    "fsrc",
+    "Va",
+    "Vb",
+    "Vc",
+    "Ia",
+    "Ib",
+    "Ic",
+    "V2",
+    "I2",
+    "V",
+    "f",
+    "Iq",
+    "Id",
+    "Q",
+    "P",
+    "Pref",
+    "trip"
+  ],
+  "aliases": {
+    "t": [
+      "^time",
+      "^t$",
+      "^t\\s*\\(s\\)",
+      "^domain$"
+    ],
+    "Vsrc": [
+      "(^|[^a-z])volt.*(src|source|grid|infinite|thev|smib)",
+      "^(v|u)(?!ar)_?(src|source|grid|thev|smib|inf)",
+      "(src|source|grid|thev).*((^|[^a-z])volt|_v$|_v_|_u$)"
+    ],
+    "fsrc": [
+      "(freq|^f_?).*(src|source|grid|smib)",
+      "(src|source|grid).*(freq|_f$|_f_)"
+    ],
+    "Va": [
+      "^(v|e|u)_?a(_|$)",
+      "^(v|e|u)a_(kv|pu|inst)",
+      "^v_?ph_?a$"
+    ],
+    "Vb": [
+      "^(v|e|u)_?b(_|$)",
+      "^(v|e|u)b_(kv|pu|inst)",
+      "^v_?ph_?b$"
+    ],
+    "Vc": [
+      "^(v|e|u)_?c(_|$)",
+      "^(v|e|u)c_(kv|pu|inst)",
+      "^v_?ph_?c$"
+    ],
+    "Ia": [
+      "^i_?a(_|$)",
+      "^ia_(ka|pu|inst)"
+    ],
+    "Ib": [
+      "^i_?b(_|$)",
+      "^ib_(ka|pu|inst)"
+    ],
+    "Ic": [
+      "^i_?c(_|$)",
+      "^ic_(ka|pu|inst)"
+    ],
+    "V2": [
+      "(v|u)_?neg",
+      "^v2",
+      "neg.*(volt|_v)",
+      "vn_poi"
+    ],
+    "I2": [
+      "i_?neg",
+      "^i2",
+      "neg.*(curr|_i)"
+    ],
+    "V": [
+      "^(v|u)_?pos",
+      "v1_?poi",
+      "((^|[^a-z])volt|^(v|u)(?!ar)).*poi",
+      "poi.*((^|[^a-z])volt|_v$|_v_)",
+      "(^|[^a-z])volt",
+      "^v1$",
+      "^vrms",
+      "^v_?pu$"
+    ],
+    "f": [
+      "(^|[^a-z])freq",
+      "^f_?(hz|poi|pll)?$",
+      "frequency",
+      "pll.*f"
+    ],
+    "Iq": [
+      "^i_?q(_|\\b)",
+      "iq_?(pos|poi|pu)",
+      "reactive.*current"
+    ],
+    "Id": [
+      "^i_?d(_|\\b)",
+      "id_?(pos|poi|pu)",
+      "active.*current"
+    ],
+    "Q": [
+      "^q_?(poi|mvar|pu)",
+      "poi.*\\bq\\b",
+      "(^|[^a-z])vars.*poi",
+      "(^|[^a-z])vars",
+      "(^|[^a-z])qelec",
+      "reactive.*power",
+      "^q$"
+    ],
+    "P": [
+      "^p_?(poi|mw|pu)",
+      "poi.*\\bp\\b",
+      "(^|[^a-z])powr.*poi",
+      "(^|[^a-z])powr",
+      "(^|[^a-z])pelec",
+      "active.*power",
+      "^p$"
+    ],
+    "Pref": [
+      "p_?ref",
+      "p_?set"
+    ],
+    "trip": [
+      "trip"
+    ]
+  }
+}

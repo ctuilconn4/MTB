@@ -1,0 +1,282 @@
+{
+  "profile": "CTUIL List of Studies Rev.0 (09.03.2025) + CEA TSCG 2007 (as amended)",
+  "version": "2026-10-28 draft",
+  "notes": [
+    "Entries with \"provisional\": true are placeholders that must be confirmed against the gazetted CEA TSCG text (or the notified 2026 Regulations) before the report is used formally.",
+    "Entries with \"source\": \"CTUIL list\" are taken directly from the CTUIL List of Studies Rev.0.",
+    "Labels used: Non-compliance / Observation / Data issue. The tool never labels a result as compliant; the final decision rests with CTUIL."
+  ],
+  "rules": {
+    "data_init_drift": {
+      "label": "Data issue",
+      "weight": 3,
+      "tol_p": 0.005,
+      "tol_q": 0.01,
+      "tol_v": 0.003,
+      "clause": "Model initialisation",
+      "text": "P/Q/V steady before the event"
+    },
+    "data_dispatch": {
+      "label": "Data issue",
+      "weight": 4,
+      "tol_pu": 0.03,
+      "clause": "CTUIL list (test conditions)",
+      "text": "Pre-event P equals the specified dispatch"
+    },
+    "data_applied_v": {
+      "label": "Data issue",
+      "weight": 4,
+      "tol_pu": 0.06,
+      "tol_dur_frac": 0.07,
+      "tol_dur_min_s": 0.03,
+      "clause": "CTUIL list (test conditions)",
+      "text": "Applied voltage and duration equal the test target"
+    },
+    "data_applied_f": {
+      "label": "Data issue",
+      "weight": 4,
+      "tol_hz": 0.02,
+      "clause": "CTUIL list (test conditions)",
+      "text": "Applied frequency equals the test target"
+    },
+    "data_channels": {
+      "label": "Data issue",
+      "weight": 5,
+      "clause": "CTUIL list K.16 / report requirements",
+      "text": "Required channels present"
+    },
+    "data_identification": {
+      "label": "Data issue",
+      "weight": 5,
+      "clause": "-",
+      "text": "Test identified with adequate confidence"
+    },
+    "data_quantum": {
+      "label": "Non-compliance",
+      "weight": 6,
+      "tol_pu": 0.005,
+      "clause": "CTUIL list K.1",
+      "source": "CTUIL list",
+      "text": "P at POI does not exceed the connectivity quantum"
+    },
+    "ride_through": {
+      "label": "Non-compliance",
+      "weight": 10,
+      "clause": "CEA TSCG Part-II.B2(3)/B2(7)/B2(2)",
+      "source": "CTUIL list",
+      "text": "Plant stays connected (no trip) through the test"
+    },
+    "current_blocking": {
+      "label": "Observation",
+      "weight": 7,
+      "max_ms": 20,
+      "clause": "CEA TSCG Part-II.B2(3)",
+      "text": "No current blocking / momentary cessation during the fault"
+    },
+    "lvrt_current_retention": {
+      "label": "Observation",
+      "weight": 4,
+      "min_pct": 95.0,
+      "p_reduction_trigger_pct": 98.0,
+      "assessment_delay_ms": 30.0,
+      "average_ms": 20.0,
+      "provisional": true,
+      "clause": "Project-specific LVRT current-retention indicator; threshold and no-dip interpretation must be confirmed for the applicable plant/CEA requirement",
+      "text": "When active power reduces during LVRT, apparent current remains near its pre-fault value"
+    },
+    "iq_response": {
+      "label": "Non-compliance",
+      "weight": 7,
+      "max_ms": 30,
+      "margin_frac": 0.15,
+      "provisional": true,
+      "clause": "Reactive current step response <= 30 ms (Draft CEA TSCG 2026); confirm in-force clause",
+      "text": "Iq reaches 90% of its fault value quickly"
+    },
+    "iq_support_present": {
+      "label": "Non-compliance",
+      "weight": 8,
+      "min_delta_iq_pu": 0.02,
+      "provisional": true,
+      "clause": "CEA TSCG Part-II.B2(3) (reactive current support during dip)",
+      "text": "Reactive current injected during LVRT / absorbed during HVRT"
+    },
+    "delta_iq_required": {
+      "label": "Non-compliance",
+      "weight": 8,
+      "K": 2.0,
+      "v_lvrt_pu": 0.9,
+      "v_hvrt_pu": 1.1,
+      "i_max_pu": 1.0,
+      "tol_frac": 0.1,
+      "margin_frac": 0.1,
+      "provisional": true,
+      "clause": "CEA TSCG Part-II.B2(3) / B2(7): reactive current change proportional to the voltage deviation (K, thresholds and tolerance to be confirmed)",
+      "text": "Reactive current change at least K x voltage deviation beyond 0.9 / 1.1 pu (limited to rated current)"
+    },
+    "k_factor": {
+      "label": "Observation",
+      "weight": 4,
+      "min": 2.0,
+      "provisional": true,
+      "clause": "Reactive current gain - CEA value to be confirmed; rule disabled until then (metric still reported)",
+      "text": "Reactive current gain (K-factor)",
+      "enabled": false
+    },
+    "p_recovery": {
+      "label": "Non-compliance",
+      "weight": 8,
+      "pct": 90,
+      "within_s": 1.0,
+      "margin_frac": 0.15,
+      "provisional": true,
+      "clause": "P recovery to 90% of pre-fault within 1 s of voltage recovery (Draft CEA TSCG 2026); confirm in-force clause",
+      "text": "Active power recovers after the fault"
+    },
+    "p_held_hvrt": {
+      "label": "Observation",
+      "weight": 4,
+      "min_frac": 0.9,
+      "clause": "CEA TSCG Part-II.B2(7)",
+      "text": "Active power maintained during HVRT"
+    },
+    "damping": {
+      "label": "Observation",
+      "weight": 6,
+      "min_zeta": 0.05,
+      "clause": "Post-disturbance stability",
+      "text": "Post-event oscillations adequately damped"
+    },
+    "undamped": {
+      "label": "Observation",
+      "weight": 9,
+      "clause": "Post-disturbance stability",
+      "text": "No sustained or growing oscillation"
+    },
+    "final_deviation": {
+      "label": "Observation",
+      "weight": 3,
+      "tol_pu": 0.03,
+      "clause": "Post-event steady state",
+      "text": "P returns to pre-event value"
+    },
+    "post_fault_overvoltage": {
+      "label": "Observation",
+      "weight": 4,
+      "max_pu": 1.2,
+      "clause": "CEA TSCG Part-II.B2(7) (HVRT envelope)",
+      "text": "No excessive post-fault overvoltage"
+    },
+    "frange_p_constant": {
+      "label": "Observation",
+      "weight": 3,
+      "tol_pu": 0.03,
+      "clause": "CEA TSCG Part-II.B2(2)",
+      "text": "P unchanged with PPC frequency flag off"
+    },
+    "rated_output": {
+      "label": "Non-compliance",
+      "weight": 7,
+      "min_pu": 0.98,
+      "provisional": true,
+      "clause": "CEA TSCG Part-II.B2(2)",
+      "source": "CTUIL list",
+      "text": "Rated output maintained at 49.5/50.5 Hz and 0.95/1.05 pu"
+    },
+    "rated_pf": {
+      "label": "Observation",
+      "weight": 3,
+      "target": 0.95,
+      "tol": 0.01,
+      "clause": "CEA TSCG Part-II.B2(2)",
+      "text": "Specified power factor achieved"
+    },
+    "ramp_rate": {
+      "label": "Non-compliance",
+      "weight": 6,
+      "max_pct_per_min": 10.0,
+      "clause": "CEA TSCG Part-II.B2(4)(i)",
+      "source": "CTUIL list",
+      "text": "Ramp rate below 10% per minute"
+    },
+    "ramp_setpoint": {
+      "label": "Observation",
+      "weight": 3,
+      "tol_pu": 0.02,
+      "clause": "CEA TSCG Part-II.B2(4)(i)",
+      "text": "Set-point reached"
+    },
+    "ramp_overshoot": {
+      "label": "Observation",
+      "weight": 2,
+      "max_pct": 5.0,
+      "clause": "CEA TSCG Part-II.B2(4)(i)",
+      "text": "Limited overshoot"
+    },
+    "fr_droop": {
+      "label": "Non-compliance",
+      "weight": 7,
+      "min_pct": 3.0,
+      "max_pct": 6.0,
+      "deadband_hz": 0.03,
+      "droop_excludes_deadband": true,
+      "clause": "CEA TSCG Part-II.B2(4)(ii,iii); IEGC 30(10)",
+      "source": "CTUIL list (3-6% droop)",
+      "text": "Droop within 3-6%"
+    },
+    "fr_deadband": {
+      "label": "Observation",
+      "weight": 3,
+      "max_dp_pu": 0.01,
+      "clause": "CTUIL list note to frequency response tests",
+      "source": "CTUIL list",
+      "text": "No response inside the dead band"
+    },
+    "fr_settling": {
+      "label": "Observation",
+      "weight": 2,
+      "max_s": 30.0,
+      "provisional": true,
+      "clause": "IEGC 2023 30(10)",
+      "text": "Frequency response settles"
+    },
+    "ifr": {
+      "label": "Non-compliance",
+      "weight": 8,
+      "min_pct": 10.0,
+      "within_s": 1.0,
+      "min_df_hz": 0.3,
+      "margin_frac": 0.1,
+      "clause": "CEA TSCG Part-II.B2(4)(ii,iii)",
+      "source": "CTUIL list",
+      "text": ">=10% of max AC capacity within 1 s for |df| > 0.3 Hz"
+    },
+    "qcap": {
+      "label": "Non-compliance",
+      "weight": 7,
+      "pf": 0.95,
+      "provisional": true,
+      "clause": "CEA TSCG Part-II.B2(1)",
+      "text": "Reactive capability 0.95 lag to 0.95 lead at POI"
+    },
+    "cmp_window": {
+      "label": "Observation",
+      "weight": 4,
+      "mae_pre": 0.02,
+      "mae_during": 0.1,
+      "mae_recovery": 0.1,
+      "mae_settling": 0.03,
+      "mae_response": 0.03,
+      "transient_exclusion_s": 0.04,
+      "clause": "CTUIL list H.5 (RMS vs EMT comparison); IEC 61400-27-2 method",
+      "text": "RMS and EMT responses agree"
+    },
+    "cmp_timing": {
+      "label": "Observation",
+      "weight": 3,
+      "max_diff_s": 0.2,
+      "clause": "CTUIL list H.5",
+      "text": "RMS and EMT recovery timing agree"
+    }
+  }
+}
