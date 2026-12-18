@@ -1,0 +1,12 @@
+<Meta name="MTB">
+  <messagelist />
+  <ViewContext>
+    <Window defn="MTB:unit_meas" call="0" />
+  </ViewContext>
+  <List classid="View">
+    <View name="MTB" zoomscale="1.25" scrollx="2311" scrolly="858" />
+    <View name="Fault" zoomscale="1.2" scrollx="490" scrolly="0" />
+    <View name="Main" zoomscale="1.875" scrollx="0" scrolly="912" />
+    <View name="unit_meas" zoomscale="1.5" scrollx="2270" scrolly="568" />
+  </List>
+</Meta>

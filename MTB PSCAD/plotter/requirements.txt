@@ -1,0 +1,11 @@
+pandas
+openpyxl
+jinja2
+plotly<6.1.0
+kaleido==0.2.1
+tsdownsample
+psutil
+mhi.psout
+pypdf
+scipy>=1.10.1
+tqdm

@@ -1,0 +1,52 @@
+{
+  "case": "C7_V1.05_100pct_PF0.95lead",
+  "sav_file": "C:\\Users\\YASH\\Downloads\\mtb_psse_dea_v3.0_koppal\\mtb_psse_dea_v3.0\\seven_cases\\C7_V1.05_100pct_PF0.95lead.sav",
+  "p_target_mw": 189.0,
+  "p_poi_mw": 189.17440795898438,
+  "q_target_mvar": -62.178621002739995,
+  "q_poi_mvar": -62.29115295410156,
+  "v_target_pu": 1.05,
+  "v_poi_pu": 1.0511387586593628,
+  "e_thevenin_pu": 1.1119511087560587,
+  "e_follows_dispatch": true,
+  "e_offset_delta": 0.01867253780364997,
+  "passes": 3,
+  "grid_bus": 97000,
+  "v_bus": 70100,
+  "attempts": [
+    {
+      "pass_n": 1,
+      "step": "cold start (existing method)",
+      "outcome": "SOLVED",
+      "e": 1.0932
+    },
+    {
+      "pass_n": 2,
+      "step": "warm start",
+      "outcome": "SOLVED",
+      "e": 1.1131
+    },
+    {
+      "pass_n": 3,
+      "step": "warm start",
+      "outcome": "SOLVED",
+      "e": 1.112
+    }
+  ],
+  "signature": {
+    "base": "c:\\users\\yash\\downloads\\mtb_psse_dea_v3.0_koppal\\mtb_psse_dea_v3.0\\seven_cases\\_seven_base.sav",
+    "base_size": 15092,
+    "base_mtime": 1792128151,
+    "cq_mw": 189.0,
+    "poi_bus": 70100,
+    "poi_meas_bus": 701001,
+    "grid_bus": 97000,
+    "v_bus": 70100,
+    "q_mode": "svg_first",
+    "svg_pct": 100.0,
+    "p_tolerance": 0.5,
+    "q_tolerance": null,
+    "v_tolerance": 0.002
+  },
+  "made": "2026-10-16T10:52:32"
+}

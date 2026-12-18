@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "f50beb3ec6bfa923",
+    "type": "split",
+    "children": [
+      {
+        "id": "7119e5c91f403022",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04a63bb497742ddf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MTB_PSCAD_GUIDE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MTB_PSCAD_GUIDE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ac43f3fc5a315969",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb2e4bdb8938507c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ed5aea9047df21d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d837eb1021cbcaee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "170804cf543d00b1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "46914ac5cec360e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "216eb1de116bd219",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "80b53e5ec8842bab",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9818081f3e1deb50",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "500eeff5da24e7e5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7ba5c895357ef1ff",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ead75d3f0a42640f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "04a63bb497742ddf",
+  "lastOpenFiles": [
+    "~$testcases.xlsx",
+    "~$testcases - Copy.xlsx",
+    "README.md",
+    "MTB_PSCAD_GUIDE.md",
+    "5_PSCAD_Equivalent.zip",
+    "Unconfirmed 624484.crdownload",
+    "export/MTB_31082026172900/SimpleSolarFarm_13.psout",
+    "export/MTB_31082026172900/SimpleSolarFarm_7.psout",
+    "export/MTB_31082026172900",
+    "SimpleSolarFarm.ifx24/SimpleSolarFarm_01.psout",
+    "SimpleSolarFarm.ifx24/SimpleSolarFarm_02.psout",
+    "SimpleSolarFarm.ifx24/SimpleSolarFarm_30001.bat",
+    "SimpleSolarFarm.ifx24/SimpleSolarFarm_2.config"
+  ]
+}

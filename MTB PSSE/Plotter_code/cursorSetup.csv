@@ -1,0 +1,920 @@
+title;rank;cursor_options;emt_pscad_signals;rms_pf_signals;rms_psse_signals;time_ranges
+#FancyName;999;min_max;V_neg_pu_PoC_ENDK;;;
+#FancyName2;999;average;Id_neg_pu_PoC_ENDK,V_neg_pu_PoC_ENDK;;;
+#Plot1;999;min_max,average;V_A_RMS_pu_PoC_ENDK,V_B_RMS_pu_PoC_ENDK;;;0
+#Plot2;999;min_max,average;;meas\m:u:bus2:A in p.u.,meas\m:u:bus2:B in p.u.;;0,2
+#Plot3;999;min_max,average;V_neg_pu_PoC_ENDK;;;0,2.2
+#Plot4;999;min_max,average;V_A_RMS_pu_PoC_ENDK;;;0,2.2
+#Plot5;999;min_max,average;V_B_RMS_pu_PoC_ENDK;;;0,2.2
+Active power - EMT;1;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;1;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;1;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;1;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;1;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;1;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;2;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;2;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;2;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;2;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;2;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;2;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;3;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;3;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;3;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;3;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;3;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;3;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;4;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;4;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;4;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;4;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;4;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;4;min_max,average;;;meas\s:qpoc_pu;0 
+Active power - EMT;5;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;5;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;5;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;5;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;5;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;5;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;6;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;6;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;6;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;6;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;6;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;6;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;7;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;7;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;7;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;7;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;7;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;7;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;8;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;8;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;8;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;8;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;8;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;8;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;9;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;9;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;9;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;9;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;9;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;9;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;10;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;10;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;10;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;10;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;10;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;10;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;11;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;11;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;11;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;11;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;11;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;11;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;12;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;12;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;12;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;12;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;12;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;12;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;13;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;13;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;13;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;13;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;13;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;13;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;14;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;14;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;14;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;14;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;14;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;14;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;15;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;15;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;15;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;15;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;15;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;15;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;16;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;16;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;16;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;16;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;16;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;16;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;17;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;17;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;17;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;17;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;17;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;17;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;18;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;18;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;18;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;18;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;18;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;18;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;19;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;19;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;19;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;19;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;19;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;19;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;20;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;20;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;20;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;20;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;20;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;20;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;21;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;21;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;21;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;21;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;21;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;21;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;22;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;22;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;22;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;22;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;22;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;22;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;23;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;23;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;23;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;23;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;23;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;23;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;24;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;24;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;24;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;24;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;24;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;24;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;25;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;25;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;25;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;25;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;25;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;25;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;26;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;26;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;26;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;26;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;26;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;26;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;27;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;27;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;27;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;27;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;27;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;27;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;28;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;28;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;28;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;28;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;28;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;28;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;29;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;29;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;29;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;29;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;29;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;29;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;30;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;30;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;30;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;30;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;30;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;30;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;31;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;31;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;31;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;31;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;31;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;31;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;32;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;32;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;32;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;32;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;32;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;32;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;33;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;33;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;33;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;33;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;33;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;33;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;34;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;34;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;34;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;34;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;34;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;34;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;35;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;35;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;35;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;35;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;35;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;35;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;36;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;36;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;36;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;36;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;36;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;36;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;37;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;37;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;37;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;37;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;37;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;37;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;38;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;38;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;38;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;38;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;38;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;38;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;39;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;39;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;39;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;39;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;39;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;39;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;40;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;40;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;40;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;40;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;40;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;40;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;41;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;41;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;41;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;41;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;41;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;41;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;42;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;42;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;42;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;42;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;42;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;42;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;43;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;43;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;43;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;43;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;43;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;43;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;44;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;44;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;44;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;44;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;44;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;44;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;45;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;45;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;45;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;45;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;45;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;45;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;46;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;46;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;46;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;46;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;46;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;46;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;47;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;47;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;47;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;47;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;47;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;47;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;48;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;48;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;48;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;48;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;48;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;48;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;49;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;49;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;49;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;49;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;49;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;49;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;50;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;50;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;50;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;50;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;50;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;50;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;51;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;51;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;51;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;51;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;51;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;51;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;52;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;52;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;52;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;52;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;52;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;52;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;53;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;53;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;53;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;53;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;53;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;53;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;54;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;54;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;54;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;54;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;54;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;54;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;55;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;55;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;55;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;55;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;55;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;55;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;56;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;56;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;56;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;56;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;56;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;56;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;57;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;57;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;57;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;57;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;57;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;57;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;58;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;58;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;58;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;58;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;58;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;58;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;59;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;59;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;59;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;59;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;59;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;59;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;60;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;60;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;60;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;60;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;60;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;60;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;61;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;61;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;61;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;61;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;61;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;61;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;62;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;62;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;62;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;62;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;62;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;62;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;63;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;63;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;63;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;63;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;63;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;63;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;64;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;64;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;64;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;64;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;64;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;64;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;65;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;65;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;65;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;65;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;65;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;65;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;66;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;66;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;66;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;66;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;66;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;66;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;67;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;67;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;67;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;67;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;67;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;67;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;68;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;68;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;68;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;68;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;68;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;68;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;69;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;69;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;69;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;69;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;69;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;69;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;70;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;70;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;70;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;70;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;70;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;70;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;71;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;71;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;71;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;71;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;71;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;71;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;72;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;72;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;72;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;72;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;72;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;72;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;73;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;73;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;73;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;73;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;73;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;73;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;74;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;74;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;74;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;74;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;74;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;74;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;75;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;75;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;75;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;75;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;75;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;75;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;76;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;76;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;76;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;76;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;76;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;76;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;77;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;77;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;77;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;77;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;77;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;77;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;78;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;78;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;78;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;78;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;78;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;78;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;79;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;79;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;79;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;79;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;79;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;79;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;80;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;80;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;80;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;80;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;80;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;80;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;81;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;81;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;81;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;81;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;81;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;81;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;82;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;82;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;82;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;82;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;82;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;82;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;83;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;83;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;83;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;83;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;83;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;83;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;84;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;84;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;84;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;84;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;84;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;84;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;85;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;85;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;85;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;85;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;85;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;85;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;86;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;86;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;86;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;86;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;86;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;86;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;87;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;87;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;87;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;87;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;87;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;87;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;88;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;88;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;88;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;88;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;88;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;88;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;89;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;89;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;89;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;89;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;89;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;89;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;90;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;90;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;90;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;90;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;90;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;90;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;91;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;91;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;91;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;91;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;91;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;91;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;92;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;92;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;92;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;92;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;92;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;92;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;93;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;93;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;93;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;93;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;93;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;93;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;94;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;94;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;94;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;94;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;94;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;94;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;95;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;95;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;95;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;95;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;95;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;95;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;96;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;96;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;96;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;96;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;96;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;96;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;97;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;97;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;97;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;97;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;97;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;97;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;98;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;98;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;98;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;98;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;98;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;98;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;99;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;99;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;99;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;99;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;99;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;99;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;100;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;100;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;100;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;100;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;100;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;100;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;101;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;101;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;101;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;101;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;101;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;101;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;102;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;102;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;102;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;102;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;102;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;102;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;103;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;103;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;103;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;103;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;103;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;103;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;104;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;104;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;104;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;104;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;104;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;104;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;105;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;105;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;105;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;105;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;105;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;105;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;106;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;106;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;106;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;106;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;106;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;106;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;107;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;107;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;107;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;107;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;107;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;107;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;108;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;108;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;108;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;108;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;108;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;108;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;109;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;109;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;109;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;109;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;109;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;109;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;110;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;110;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;110;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;110;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;110;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;110;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;111;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;111;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;111;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;111;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;111;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;111;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;112;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;112;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;112;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;112;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;112;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;112;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;113;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;113;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;113;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;113;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;113;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;113;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;114;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;114;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;114;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;114;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;114;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;114;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;115;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;115;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;115;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;115;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;115;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;115;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;116;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;116;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;116;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;116;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;116;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;116;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;117;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;117;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;117;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;117;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;117;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;117;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;118;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;118;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;118;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;118;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;118;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;118;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;119;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;119;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;119;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;119;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;119;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;119;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;120;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;120;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;120;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;120;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;120;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;120;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;121;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;121;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;121;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;121;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;121;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;121;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;122;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;122;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;122;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;122;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;122;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;122;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;123;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;123;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;123;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;123;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;123;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;123;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;124;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;124;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;124;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;124;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;124;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;124;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;125;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;125;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;125;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;125;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;125;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;125;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;126;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;126;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;126;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;126;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;126;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;126;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;127;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;127;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;127;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;127;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;127;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;127;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;128;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;128;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;128;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;128;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;128;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;128;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;129;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;129;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;129;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;129;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;129;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;129;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;130;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;130;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;130;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;130;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;130;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;130;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;131;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;131;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;131;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;131;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;131;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;131;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;132;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;132;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;132;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;132;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;132;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;132;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;133;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;133;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;133;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;133;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;133;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;133;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;134;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;134;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;134;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;134;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;134;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;134;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;135;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;135;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;135;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;135;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;135;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;135;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;136;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;136;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;136;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;136;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;136;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;136;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;137;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;137;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;137;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;137;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;137;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;137;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;138;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;138;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;138;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;138;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;138;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;138;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;139;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;139;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;139;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;139;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;139;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;139;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;140;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;140;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;140;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;140;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;140;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;140;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;141;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;141;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;141;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;141;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;141;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;141;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;142;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;142;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;142;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;142;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;142;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;142;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;143;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;143;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;143;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;143;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;143;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;143;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;144;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;144;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;144;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;144;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;144;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;144;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;145;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;145;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;145;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;145;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;145;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;145;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;146;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;146;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;146;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;146;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;146;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;146;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;147;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;147;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;147;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;147;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;147;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;147;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;148;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;148;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;148;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;148;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;148;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;148;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;149;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;149;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;149;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;149;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;149;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;149;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;150;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;150;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;150;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;150;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;150;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;150;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;151;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;151;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;151;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;151;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;151;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;151;min_max,average;;;meas\s:qpoc_pu;0
+Active power - EMT;152;min_max,average;P_pu_PoC;;;0
+Active power - RMS - PF;152;min_max,average;;meas\s:ppoc_pu;;0
+Active power - RMS - PSSE;152;min_max,average;;;meas\s:ppoc_pu;0
+Reactive power - EMT;152;min_max,average;Q_pu_PoC;;;0
+Reactive power - RMS - PF;152;min_max,average;;meas\s:qpoc_pu;;0
+Reactive power - RMS - PSSE;152;min_max,average;;;meas\s:qpoc_pu;0

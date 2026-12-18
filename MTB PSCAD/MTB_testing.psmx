@@ -1,0 +1,6 @@
+<Meta name="MTB_testing">
+  <messagelist />
+  <ViewContext>
+    <Window defn="MTB_testing:Main" call="0" />
+  </ViewContext>
+</Meta>
