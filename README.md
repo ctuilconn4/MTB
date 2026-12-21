@@ -72,7 +72,7 @@ The MTB is a framework for dynamic simulation testing and evidence. It does not 
 |---|---|---|
 | Simulation | Dynamic RMS (PSSE) and EMT (PSCAD) test cases, run in batches | Steady-state and power quality simulation studies; the seven PSSE operating points are used only as initial conditions for the dynamic tests |
 | Model checks | Automated compliance checks of simulation outputs against configured criteria | Model sanity checks |
-| Results | Interactive HTML plots and traceable evidence for each test, restricted to parameters at the POI | Review of unit-level simulation results; review of equipment-level plots in plant simulations |
+| Results | Interactive HTML plots and traceable evidence for each test, restricted to parameters at the POI | Review of unit-level simulation results; review of equipment-level plots in plant simulations benchmarking of PSSE and PSCAD result |
 | Documentation | Run records linking cases, model revisions and criteria versions | Review of test reports and other documentation |
 | Plant types | Renewable energy sources, with emphasis on dynamic requirements where re-tuning is time-consuming | Other plant types |
 
