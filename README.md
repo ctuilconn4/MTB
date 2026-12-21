@@ -1,10 +1,10 @@
 # MTB (Model Test Bench)
 
-**MTB (Model Test Bench)** is an automation framework developed to support grid-compliance simulation studies using **PSS®E and PSCAD**. It automates the preparation and execution of selected simulation test cases and supports the analysis of simulation results.
+**MTB (Model Test Bench)** is an automation framework developed to support grid-compliance simulation studies using **PSSE and PSCAD**. It automates the preparation and execution of selected simulation test cases and supports the analysis of simulation results.
 
 The CTUIL MTB is intended to help generating-station owners, consultants and model developers evaluate generating-plant simulation models with reference to applicable **Indian grid requirements**, including the relevant Central Electricity Authority (CEA) technical standards and the CTUIL List of Studies.
 
-The framework provides a structured and repeatable process for preparing test cases, running simulations in PSS®E and PSCAD, reviewing plant responses and identifying model issues that may require correction.
+The framework provides a structured and repeatable process for preparing test cases, running simulations in PSSE and PSCAD, reviewing plant responses and identifying model issues that may require correction.
 
 ---
 
@@ -16,7 +16,7 @@ The following workflow illustrates how MTB can be used for pre-submission verifi
 
 The process has two broad stages:
 
-1. **Consultant / developer pre-submission verification:** Prepare the PSS®E and PSCAD simulation models, execute the selected test cases through MTB, visualise the responses and review the results using the CON4 Analyser. If the results do not meet the applicable CEA criteria, the model can be tuned and the MTB checks repeated before submission.
+1. **Consultant / developer pre-submission verification:** Prepare the PSSE and PSCAD simulation models, execute the selected test cases through MTB, visualise the responses and review the results using the CON4 Analyser. If the results do not meet the applicable CEA criteria, the model can be tuned and the MTB checks repeated before submission.
 2. **CTUIL formal review:** Submit the model and supporting MTB results for CTUIL review. If observations are issued, the developer can revise the model and return to the MTB testing stage before resubmitting the updated results.
 
 The timelines shown in the workflow are indicative process durations, not guaranteed completion times.
