@@ -39,7 +39,7 @@ MTB is organised as a sequence of modules. The process is iterative: developers 
 
 The main modules are:
 
-1. **Test Case Preparation** – Select and prepare the required test cases and verify the case setup and initial operating conditions.
+1. **Build Scenarios** – Select and prepare the required test cases and verify the case setup and initial operating conditions.
 2. **Batch Running of Simulation Cases** – Execute the selected PSCAD and PSS®E cases through the MTB automation workflow.
 3. **Visualization Tool** – View and inspect PSCAD and PSS®E simulation results through a common HTML-based visualisation platform.
 4. **CON4 Analyser** – Analyse compliance and non-compliance behaviour, identify response differences and determine areas where model tuning may be required.
