@@ -92,7 +92,7 @@ The MTB requires the relevant simulation software and Python environment to be i
 
 ### Python Version Requirement
 
-**Required:** Python **3.14** or **3.13.4** only. Versions lower or higher than these are not supported.
+**Required:** Python **3.14** or **3.13.4** only. 
 
 Install the main MTB Python dependencies from the repository root:
 
