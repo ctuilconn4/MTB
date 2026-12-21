@@ -115,5 +115,3 @@ The principal software requirements are:
 - **Plotter dependencies** – for generating interactive simulation reports.
 
 Users must have the appropriate software installations, licences, model files and compiler dependencies required by their simulation environment.
-
-Thank you to Danish Energy Agency for extending support and guidance.
