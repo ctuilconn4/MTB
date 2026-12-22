@@ -115,3 +115,5 @@ The principal software requirements are:
 - **Plotter dependencies** – for generating interactive simulation reports.
 
 Users must have the appropriate software installations, licences, model files and compiler dependencies required by their simulation environment.
+
+We thank the Danish Energy Agency (DEA) for extensive its valuable technical support and Cooperation in the development of the Model Test Bench (MTB), tailored to meet the specific requirements of the Indian grid. The Cooperation has been part of the India Denmark Energy Partnership (INDEP)
