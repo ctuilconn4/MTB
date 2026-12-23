@@ -1,5 +1,0 @@
-et_xmlfile==2.0.0
-openpyxl==3.1.5
-pillow==12.2.0
-RapidFuzz==3.14.5
-ttkbootstrap==1.20.3
