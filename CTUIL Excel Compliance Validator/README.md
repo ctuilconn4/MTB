@@ -1,4 +1,4 @@
-# CTUIL Compliance Validator
+# Documents Verification Tool
 
 Validates filename, document name, and folder name references in a CTUIL compliance
 validation workbook against submitted folders and zip files.
@@ -6,7 +6,7 @@ validation workbook against submitted folders and zip files.
 ## Install
 
 ```powershell 
-cd "C:\Users\yourUsername\Desktop\CTUIL\1 My Work\Complaince Sheet Verifier\ComplianceValidator"
+cd "C:\Users\yourUsername\Desktop\Source_Code"
 py -m pip install -r requirements.txt
 ```
 
